@@ -7,5 +7,5 @@
 - Beispielanwendungen
 - Was sind potentielle Pitfalls und Gefahren?
 - Alternative Konzepte (und woran sie scheitern :) )
-- Zukunftsausblick
+- Zukunftsausblick/ Einsatzmöglichkeiten der Technologie
 - Quellen
