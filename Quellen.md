@@ -5,6 +5,8 @@ https://link.springer.com/article/10.1007/s00287-021-01386-4 Europäische Dateni
 http://emansour.com/research/meccano/solid_protocols.pdf Solid: A Platform for Decentralized Social
 Applications Based on Linked Data (Gute Quelle!)
 
+https://eprint.iacr.org/2023/967 (https://eprint.iacr.org/2023/967.pdf) - Data Sovereignity
+
 https://solidproject.org/ Seite
 
 https://link.springer.com/chapter/10.1007/978-981-15-8289-9_24 SOLID: A Web System to Restore the Control of Users’ Personal Data
